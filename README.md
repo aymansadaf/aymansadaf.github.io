@@ -30,7 +30,7 @@ The site introduces me as an Information Technology student at FIU focused on cy
 
 - **Responsive dropdown navigation:** on phones, a `<button>` labelled "Menu" opens and closes the links. It updates `aria-expanded`, uses `aria-controls="primary-nav"`, closes on Escape (focus goes back to the button), on link selection, and on outside click. At 768px and up, a horizontal navigation bar is shown.
 - **Dark/light theme toggle:** uses `aria-pressed`, follows the system preference on first visit, and remembers the choice in `localStorage`.
-- **Dynamic project gallery:** project objects are stored in an array, cached with `JSON.stringify()`, read back with `JSON.parse()`, and rendered as cards with a loop. Filter buttons show All, Cloud, or Security projects, and a live region announces the count. The raw JSON can be viewed in an expandable panel.
+- **Dynamic project gallery:** project objects are stored in an array, cached with `JSON.stringify()`, read back with `JSON.parse()`, and rendered as cards with a loop. Six projects are shown. Filter buttons show All, Cloud, Security, or Web projects, and a live region announces the count. The raw JSON can be viewed in an expandable panel.
 - **Contact form validation:** name, email, topic (select), follow-up date (date), reply method (radio), message (textarea with character counter), and consent (checkbox). HTML5 attributes (`required`, `minlength`, `maxlength`, `pattern`, `min`) are checked by JavaScript, which shows text error messages under each field, an error summary, and focuses the first problem. A success message appears when all input is valid. No data is sent to a server.
 - **Accessibility:** `lang="en"`, skip-to-main-content link, logical heading order, visible focus outlines, 44px+ touch targets, errors shown with text and an icon (not color alone), table caption and `scope` headers, and `prefers-reduced-motion` support.
 - **Performance and SEO:** all images are compressed progressive JPGs with `width`/`height` set, below-the-fold project images use `loading="lazy"`, the script is loaded with `defer`, and the page has a descriptive title and meta description.
@@ -48,7 +48,10 @@ aymansadaf.github.io/
 │   ├── profile.jpg
 │   ├── project1.jpg
 │   ├── project2.jpg
-│   └── project3.jpg
+│   ├── project3.jpg
+│   ├── project4.jpg
+│   ├── project5.jpg
+│   └── project6.jpg
 ├── wireframes/
 │   ├── low_fidelity.jpg
 │   └── high_fidelity.jpg
@@ -68,4 +71,4 @@ Tested at about 375px (phone), 768px (tablet), and 1280px (desktop): no horizont
 
 ## Notes
 
-Project images are diagrams and mockups I made to illustrate each project. The contact form is a front-end demo only.
+Project images 1–5 are diagrams and illustrations I made of each tool's output; project 6 is a real screenshot of this site. The contact form is a front-end demo only.

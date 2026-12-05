@@ -22,15 +22,15 @@ const projects = [
     alt: "Architecture diagram: browser to CloudFront and S3, plus API Gateway to Lambda to DynamoDB, deployed by GitHub Actions"
   },
   {
-    id: "py-toolkit",
-    title: "Python Security Toolkit",
+    id: "port-scanner",
+    title: "Multithreaded Port Scanner",
     category: "Security",
     status: "Complete",
     description:
-      "About ten command-line security tools I wrote while teaching myself Python: a multithreaded port scanner, log analyzer, network recon helper, threat classifier, and file integrity monitor that alerts on changed hashes.",
-    tags: ["Python", "threading", "sqlite3", "regex", "APIs"],
+      "A Python command-line scanner that checks a range of TCP ports on a lab host using a pool of threads, so a full scan finishes in seconds instead of minutes. Results are saved to SQLite for later comparison.",
+    tags: ["Python", "socket", "threading", "sqlite3"],
     image: "images/project2.jpg",
-    alt: "Terminal screenshot of the port scanner listing open ports 22, 80 and 443 on a test host"
+    alt: "Illustration of the port scanner's terminal output listing open ports 22, 80 and 443 on a lab host"
   },
   {
     id: "audit-tool",
@@ -38,10 +38,43 @@ const projects = [
     category: "Security",
     status: "In progress",
     description:
-      "Combining my separate scripts into one menu-driven audit tool. Each scan saves its findings to a SQLite database so results can be compared over time and exported as a report.",
+      "Combining my separate security scripts into one menu-driven audit tool. Each scan saves its findings to a SQLite database so results can be compared over time and exported as a report.",
     tags: ["Python", "SQLite", "CLI", "Reporting"],
     image: "images/project3.jpg",
     alt: "Mockup of the audit tool's text menu with options for port scan, log review, integrity check and report"
+  },
+  {
+    id: "log-analyzer",
+    title: "Log Analyzer",
+    category: "Security",
+    status: "Complete",
+    description:
+      "Parses authentication logs with regular expressions to count failed logins by IP address and flag likely brute-force attempts, then prints a short summary of the most active sources.",
+    tags: ["Python", "regex", "log analysis"],
+    image: "images/project4.jpg",
+    alt: "Illustration of the log analyzer's terminal summary showing failed login counts by IP address"
+  },
+  {
+    id: "file-integrity",
+    title: "File Integrity Monitor",
+    category: "Security",
+    status: "Complete",
+    description:
+      "Records a baseline of SHA-256 hashes for a folder, then rescans it and reports any file that was added, deleted, or changed, which is a basic way to spot tampering.",
+    tags: ["Python", "hashlib", "sqlite3"],
+    image: "images/project5.jpg",
+    alt: "Illustration of the file integrity monitor's terminal output reporting one modified and one new file"
+  },
+  {
+    id: "portfolio",
+    title: "This Portfolio Website",
+    category: "Web",
+    status: "Complete",
+    description:
+      "A mobile-first, accessible portfolio built without frameworks: keyboard-friendly dropdown menu, dark mode, a JavaScript-generated gallery, and client-side form validation. It scores 100 in all four Lighthouse categories.",
+    tags: ["HTML", "CSS Grid", "JavaScript", "GitHub Pages"],
+    image: "images/project6.jpg",
+    alt: "Screenshot of this portfolio's home page on a desktop screen"
   }
 ];
 
